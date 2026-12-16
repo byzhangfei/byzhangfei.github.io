@@ -1,0 +1,33 @@
+:root{color-scheme:dark;--bg:#080b10;--panel:#111722;--ink:#f1f1ed;--muted:#b9c2ce;--line:#303946;--accent:#aecaff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:var(--accent);text-underline-offset:.25em}a:hover{color:white}
+a:focus-visible,button:focus-visible{outline:2px solid #a8ceff;outline-offset:4px}
+.wrap{width:min(calc(100% - 44px),1120px);margin:auto}
+header{border-bottom:1px solid var(--line)}header .wrap{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+header .brand{font-weight:700;color:var(--ink);text-decoration:none}
+.intro{padding:clamp(48px,9vw,110px) 0 45px}
+.kicker{color:var(--accent);letter-spacing:.12em;font-size:.79rem}
+h1,h2,h3,p{margin:0}h1,h2{font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-weight:600;line-height:1.18}
+h1{font-size:clamp(2.8rem,7vw,5.1rem);margin:.28em 0 .3em}h2{font-size:clamp(1.8rem,4vw,3.1rem);margin:0 0 .6em}h3{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .38em}
+p{color:var(--muted);max-width:62ch}nav{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:23px}
+section{padding:38px 0;border-top:1px solid var(--line);scroll-margin-top:18px}
+.case{padding:25px 0;border-bottom:1px solid var(--line)}.case:last-child{border-bottom:0}
+.case > p+p{margin-top:8px}.details{display:grid;gap:9px;margin:14px 0 0}.details > div{display:grid;grid-template-columns:7.8em 1fr;gap:.25em .8em}.details dt{font-weight:600;color:var(--ink)}.details dd{margin:0;color:var(--muted);max-width:68ch}
+.worklinks{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:16px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+figure{margin:0}figure a{display:block;border:1px solid var(--line);background-color:var(--panel);overflow:hidden;border-radius:8px}
+figure img{width:100%;height:auto;display:block}figcaption{font-size:.88rem;margin-top:7px;color:var(--muted)}
+.foot{display:flex;gap:20px 30px;align-items:center;padding:26px 0 42px}.qr{width:100px;height:100px;border-radius:6px}.award{margin:30px 0 0}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.details > div{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;gap:22px}figure img{max-height:740px;object-fit:contain}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Retain the palette, borders, and typography from the main project's detail pages. */
+:root{--bg:#252525;--panel:#171717;--muted:#bfbfbf;--line:#ffffff1a;--accent:#aecaff}
+body{font-family:"Noto Serif SC","Noto Serif SC Fallback","Microsoft YaHei",serif;background:var(--background);color:var(--foreground)}
+header{border:0}.back{display:inline-block;text-decoration:none}
+.intro{padding-top:clamp(100px,14vw,150px)}
+h1,h2,h3{font-family:inherit;font-weight:400}
+h1{letter-spacing:-.035em}
+.case > p,.intro > p{font-size:clamp(.96rem,1.6vw,1.1rem)}
+.film-frame{max-width:900px;padding:0;margin-top:22px;border:1px solid var(--line);border-radius:.65rem;background:#050505;overflow:hidden}
+.film-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+@media(max-width:560px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure a{border-radius:5px}figcaption{font-size:.78rem}}

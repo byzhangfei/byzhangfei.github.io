@@ -1,7 +1,7 @@
 // Portfolio speed-v5 Service Worker (0-byte repeat visits, media cache, idle route warming)
-const CACHE_NAME = 'portfolio-sw-278e8d647b6f52db';
+const CACHE_NAME = 'portfolio-sw-efd4c077c057fb36';
 const MEDIA_CACHE = 'portfolio-media-v1';
-const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-6651f092ae07c6ae.js"];
+const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-d30b4effd872d9c5.js"];
 const MAX_MEDIA = 220;
 
 self.addEventListener('install', event => {
@@ -20,7 +20,7 @@ self.addEventListener('activate', event => {
   );
 });
 
-const routeChunks = ["/_next/static/css/1f1f135d21a0128b.css", "/_next/static/css/c1104bd19141c5b0.css", "/_next/static/chunks/286-237d84aac039b377.js", "/_next/static/chunks/272-5f41402c4057eac2.js", "/_next/static/chunks/app/works/%5Bslug%5D/page-8356b60a5a44fcfc.js", "/_next/static/chunks/app/honors/page-1c2fd30605302c1f.js"];
+const routeChunks = ["/_next/static/css/1f1f135d21a0128b.css", "/_next/static/css/c1104bd19141c5b0.css", "/_next/static/chunks/286-237d84aac039b377.js", "/_next/static/chunks/272-3a0783db8a6b68da.js", "/_next/static/chunks/app/works/%5Bslug%5D/page-8356b60a5a44fcfc.js", "/_next/static/chunks/app/honors/page-887811a80c7910a8.js"];
 const warming = new Map();
 function warm(cache, url) {
   if (warming.has(url)) return warming.get(url);
