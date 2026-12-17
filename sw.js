@@ -1,6 +1,6 @@
 // Portfolio speed-v5 Service Worker (0-byte repeat visits, media cache, idle route warming)
-const CACHE_NAME = 'portfolio-sw-899b51d36ecd54c7';
-const MEDIA_CACHE = 'portfolio-media-v4';
+const CACHE_NAME = 'portfolio-sw-f39ffa2ad034b889';
+const MEDIA_CACHE = 'portfolio-media-v5';
 const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-d10765f008003755.js"];
 const MAX_MEDIA = 220;
 
@@ -15,12 +15,12 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys => Promise.all(
-      keys.filter(k => (k.startsWith('portfolio-sw-') && k !== CACHE_NAME) || ['portfolio-media-v1', 'portfolio-media-v2', 'portfolio-media-v3'].includes(k)).map(k => caches.delete(k))
+      keys.filter(k => (k.startsWith('portfolio-sw-') && k !== CACHE_NAME) || ['portfolio-media-v1', 'portfolio-media-v2', 'portfolio-media-v3', 'portfolio-media-v4'].includes(k)).map(k => caches.delete(k))
     )).then(() => self.clients.claim())
   );
 });
 
-const routeChunks = ["/_next/static/css/1f1f135d21a0128b.css", "/_next/static/css/c1104bd19141c5b0.css", "/_next/static/chunks/286-a28de14eb6603946.js", "/_next/static/chunks/272-cbe79eda7aa9b9ad.js", "/_next/static/chunks/app/works/%5Bslug%5D/page-8356b60a5a44fcfc.js", "/_next/static/chunks/app/honors/page-bd18d613c6272351.js"];
+const routeChunks = ["/_next/static/css/1f1f135d21a0128b.css", "/_next/static/css/c1104bd19141c5b0.css", "/_next/static/chunks/286-a28de14eb6603946.js", "/_next/static/chunks/272-cbe79eda7aa9b9ad.js", "/_next/static/chunks/app/works/%5Bslug%5D/page-8356b60a5a44fcfc.js", "/_next/static/chunks/app/honors/page-b499f0530d4db06b.js"];
 const warming = new Map();
 function warm(cache, url) {
   if (warming.has(url)) return warming.get(url);
