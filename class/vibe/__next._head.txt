@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[47740,["/class/vibe/_next/static/chunks/184640l6s3sya.js","/class/vibe/_next/static/chunks/06drjnd6lcgz..js"],"ViewportBoundary"]
+3:I[47740,["/class/vibe/_next/static/chunks/184640l6s3sya.js","/class/vibe/_next/static/chunks/06drjnd6lcgz..js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"VIBECODE — AI 氛围式编程课堂"}],["$","meta","1",{"name":"description","content":"课堂展示：从想法到产品，用 AI IDE 氛围式编程。讲解 AI 氛围编程、AI IDE、项目实战、Bug 调试、软件开发完整流程。"}],["$","meta","2",{"name":"generator","content":"v0.app"}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Jx1VJEQwgbJ3JlGYO-cuF"}

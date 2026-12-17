@@ -1,7 +1,7 @@
 // Portfolio speed-v5 Service Worker (0-byte repeat visits, media cache, idle route warming)
-const CACHE_NAME = 'portfolio-sw-9f955fc08ec038e8';
+const CACHE_NAME = 'portfolio-sw-977284f6a627a995';
 const MEDIA_CACHE = 'portfolio-media-v1';
-const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-1cf77b81ddf16211.js"];
+const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-faae860c2a90e5d0.js"];
 const MAX_MEDIA = 220;
 
 self.addEventListener('install', event => {
@@ -20,7 +20,7 @@ self.addEventListener('activate', event => {
   );
 });
 
-const routeChunks = ["/_next/static/css/1f1f135d21a0128b.css", "/_next/static/css/c1104bd19141c5b0.css", "/_next/static/chunks/286-237d84aac039b377.js", "/_next/static/chunks/272-ca80a875006b3aad.js", "/_next/static/chunks/app/works/%5Bslug%5D/page-8356b60a5a44fcfc.js", "/_next/static/chunks/app/honors/page-bd18d613c6272351.js"];
+const routeChunks = ["/_next/static/css/1f1f135d21a0128b.css", "/_next/static/css/c1104bd19141c5b0.css", "/_next/static/chunks/286-237d84aac039b377.js", "/_next/static/chunks/272-41ddc59b86776c0b.js", "/_next/static/chunks/app/works/%5Bslug%5D/page-8356b60a5a44fcfc.js", "/_next/static/chunks/app/honors/page-bd18d613c6272351.js"];
 const warming = new Map();
 function warm(cache, url) {
   if (warming.has(url)) return warming.get(url);
@@ -91,7 +91,14 @@ self.addEventListener('fetch', event => {
     event.respondWith(
       caches.open(MEDIA_CACHE).then(cache =>
         cache.match(req).then(hit => {
-          if (hit) return hit;
+          if (hit) {
+            if (!/[-.][a-f0-9]{12,}\./.test(p)) {
+              event.waitUntil(fetch(req).then(response => {
+                if (response.ok && response.type === 'basic') return cache.put(req, response);
+              }).catch(() => {}));
+            }
+            return hit;
+          }
           return fetch(req).then(res => {
             if (res && res.ok && res.type === 'basic') {
               cache.put(req, res.clone());
