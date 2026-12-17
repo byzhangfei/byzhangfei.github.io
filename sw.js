@@ -1,5 +1,5 @@
 // Portfolio speed-v5 Service Worker (0-byte repeat visits, media cache, idle route warming)
-const CACHE_NAME = 'portfolio-sw-e1cd8f2f42f75e3e';
+const CACHE_NAME = 'portfolio-sw-9f955fc08ec038e8';
 const MEDIA_CACHE = 'portfolio-media-v1';
 const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-1cf77b81ddf16211.js"];
 const MAX_MEDIA = 220;

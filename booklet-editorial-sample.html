@@ -668,7 +668,13 @@
         }
       }
     </style>
-  <script src="/_next/static/portfolio-navigation-abdeb5df0d1af718.js"></script></head>
+  <script src="/_next/static/portfolio-navigation-abdeb5df0d1af718.js"></script><style id="portfolio-media-protection">img,video{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}</style><script>
+for (const type of ['contextmenu', 'dragstart']) {
+  document.addEventListener(type, event => {
+    if (event.target instanceof Element && event.target.closest('img,video')) event.preventDefault();
+  });
+}
+</script></head>
   <body>
     <header class="toolbar">
       <div class="toolbar-copy">
