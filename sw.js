@@ -1,7 +1,7 @@
 // Portfolio speed-v5 Service Worker (0-byte repeat visits, media cache, idle route warming)
-const CACHE_NAME = 'portfolio-sw-783d060186fc7507';
+const CACHE_NAME = 'portfolio-sw-d10765f008003755';
 const MEDIA_CACHE = 'portfolio-media-v1';
-const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-685d689650efe708.js"];
+const CORE_PRECACHE = ["/", "/_next/static/media/portfolio-noto-serif-sc-headings-a48f5789f5a90cb0.woff2", "/_next/static/media/portfolio-noto-serif-sc-home-5127833398b77c78.woff2", "/_next/static/chunks/webpack-c70435854c13edc7.js", "/images/contact-icons/mail.svg", "/images/contact-icons/phone.svg", "/images/contact-icons/wechat.svg", "/images/contact-icons/qq.svg", "/_next/static/chunks/portfolio-home-d10765f008003755.js"];
 const MAX_MEDIA = 220;
 
 self.addEventListener('install', event => {
